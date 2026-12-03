@@ -2868,7 +2868,7 @@ https://www.youtube.com/watch?v=b6-aH0UBG7A
 
 19.842 &emsp; "On October 6, 2025, after serving nearly eight months as Secretary of the Commerce Department, you finally divested your multi-billion dollar stake in Cantor Fitzgerald by selling your portion of the company to your children. Recent Bloomberg reporting found that on the very next day, October 7, a credit document was filed in New York revealing that Tether lent an undisclosed amount to a trust called “Dynasty Trust A.” Your four children are the trust’s beneficiaries. The loan is reportedly secured by “all assets” held by the trust, including “more than half the equity in Cantor Fitzgerald.” This document raises questions about whether Tether may have helped provide your children with the capital needed to purchase your stake in Cantor Fitzgerald, and in return, secured an interest in your children’s assets." [-Elizabeth Warren and Ron Wyden, 29 April 2026 letter to Howard Lutnick](https://www.banking.senate.gov/imo/media/doc/20260429warrenwydenlettertolutnickretethercantorfitzgeraldloan.pdf)
 
-19.843 &emsp; "Please provide all records relating to the terms of any loan or other provision extended to Howard Lutnick or the Lutnick Family by Tether that enabled him to transfer his ownership stake to his children." [-Richard Blumenthal, US Senate Committee on Homeland Security and Governmental Affairs, Permanent Subcommittee on Investigations October 8 2026 letter to Brandon Lutnick](https://www.hsgac.senate.gov/wp-content/uploads/2026-10-08-Letter-from-Sen-Blumenthal-to-Chairman-Lutnick.pdf)  
+19.843 &emsp; "Please provide all records relating to the terms of any loan or other provision extended to Howard Lutnick or the Lutnick Family by Tether that enabled him to transfer his ownership stake to his children." [-Richard Blumenthal, US Senate Committee on Homeland Security and Governmental Affairs, Permanent Subcommittee on Investigations October 8 2026 letter to Brandon Lutnick](https://www.hsgac.senate.gov/wp-content/uploads/2026-10-08-Letter-from-Sen-Blumenthal-to-Chairman-Lutnick.pdf)
 
 19.85 &emsp; During the same period, i.e., June and July 2025, and prior to the transfer of now Secretary Lutnick's assets to the Dynasty Trust A, Congress was engaged in final consideration of the GENIUS Act, a stablecoin law that benefited Tether and received final passage and presidential approval in July 205. Now Secretary Lutnick was involved in consideration and enactment of the GENIUS Act as Secretary of Commerce and a member of the President's Council on Digital Assets. [Discovery memorandum in re ex parte application of Electric Solidus INC. D/B/A Swan Bitcoin for an order to take discovery](https://www.scribd.com/document/1017419099/2026-03-23-002-Memo-of-Law-ISO-1782-App)
 
@@ -2881,3 +2881,480 @@ https://www.youtube.com/watch?v=b6-aH0UBG7A
 19.9 &emsp; "Cantor is a true friend of Bitcoin" [-Paolo Ardoino](https://x.com/paoloardoino/status/1900596637979853185)
 
 19.91 &emsp; Tether's Q4 2024 attestation [reports](https://tether.io/news/tether-hits-13-billion-profits-for-2024-and-all-time-highs-in-u-s-treasury-holdings-usdt-circulation-and-reserve-buffer-in-q4-2024-attestation/) $13 billion in profit.
+
+# 20 THE GENIUS ACT
+
+20.1 &emsp; The primary version of the GENIUS Act (Guiding and Establishing National Innovation for U.S. Stablecoins Act) of 2025 [is introduced](https://www.govtrack.us/congress/bills/119/s919/text/is) in the US Senate by Bill Hagerty, Cynthia Lummis, Kirsten Gillibrand, and Tim Scott on 10 March 2025.
+
+20.11 &emsp; Also on this day: "GM, back to Washington DC today" [-Paolo Ardoino](https://x.com/paoloardoino/status/1899074589868581364)
+
+20.12 &emsp; An earlier version of the bill was [first introduced](https://www.cov.com/en/news-and-insights/insights/2025/02/seven-things-to-know-about-the-federal-stablecoin-bill-the-genius-act) on 4 February 2025.
+
+20.121 &emsp; This was based on draft legislation Bill Hagerty [released](https://www.hagerty.senate.gov/press-releases/2024/10/10/hagerty-releases-discussion-draft-of-comprehensive-stablecoin-legislation/) on 10 October 2024.
+
+20.122 &emsp; "Stablecoins have the potential not only to enhance transactions and payment systems, but also to help create new demand for U.S. Treasuries as we work to address our unsustainable deficit," [said Senator Hagerty](https://www.hagerty.senate.gov/press-releases/2024/10/10/hagerty-releases-discussion-draft-of-comprehensive-stablecoin-legislation/). "For too long, these benefits and the broader promise of stablecoins have been hindered by the lack of clear regulations. My draft legislation provides much-needed clarity, putting in place the legal framework necessary to unlock this technology’s full potential for the benefit of Americans."
+
+20.2 &emsp; The month before, on 13 September 2024, Tether [announced](https://tether.io/news/industry-leader-jesse-spiro-joins-tether-as-head-of-government-affairs/) that they were hiring Jesse Spiro as Head of Government Affairs.
+
+20.21 &emsp; On 26 February 2025, Jesse Spiro [registers](https://lda.gov/filings/public/filing/6d351923-49fd-4662-b017-c3d9150a696f/print/) Jucundus Business Services LLC as a organization/lobbying firm lobbying on behalf Tether Holdings, S.A. de C.V. and Giancarlo Devasini, c/o SHRM Trustees BVI Limited
+
+20.211 &emsp; On a 21 April 2025 Lobbying Disclosure Act of 1995 Lobbying Report, Jesse Spiro [reports](https://lda.gov/filings/public/filing/582b5e28-638b-4083-abaf-dca18ce9b4a6/print/) $40,000 of lobbying income for Jucundus Business Services LLC specifying activity related to "legislative and regulatory policies related to cryptocurrency" and "S. 394, GENIUS Act of 2025" and "H.R. 2392, STABLE Act of 2025"
+
+20.212 &emsp; Jesse Spiro list his [contact email](https://lda.gov/filings/public/filing/582b5e28-638b-4083-abaf-dca18ce9b4a6/print/) as jesse.spiro@tether.to
+
+20.22 &emsp; "I think that Genius Act is a step in the right direction." [-Paolo Ardoino on *Bankless*](https://banklesscom.beehiiv.com/p/the-stablecoin-king-tether-ceo-paolo-ardoino)
+
+20.221 &emsp; "it creates a strong framework for domestic stablecoins, as well as foreign stablecoins like USDT that could find in their ability to meet their requirements through comparable regimes." [-Paolo Ardoino on *Bankless*](https://banklesscom.beehiiv.com/p/the-stablecoin-king-tether-ceo-paolo-ardoino)
+
+20.222 &emsp; "the Genius Act creates a very, very high bar for everyone. That's the thing that I think I like the most, and it's very fair. In a sense that it creates a very high bar when it comes to AML and compliance. Yesterday, there was a huge news of Tether collaborating with the Department of Justice. Tether was able, with its own means, almost one year and a half ago at this point, to identify through its monitoring technology. We built, I think, the most amazing technology for monitoring our secondary markets in the blockchain ecosystem when it comes to stable coins and specific USDT. We were able to identify a big battery scheme and when we did that, we immediately notified the law enforcement, i.e. the DOJ, and they agreed with our analysis. We proceed to the freezing and now basically the DOJ is in the process of receiving this money and working on restitution." [-Paolo Ardoino on *Bankless*](https://banklesscom.beehiiv.com/p/the-stablecoin-king-tether-ceo-paolo-ardoino)
+
+20.223 &emsp; "We collaborated with more than 250 law enforcement agencies across more than 55 different countries." [-Paolo Ardoino on *Bankless*](https://banklesscom.beehiiv.com/p/the-stablecoin-king-tether-ceo-paolo-ardoino)
+
+20.224 &emsp; "Tether has in this moment as a group equity has around $176 billion in front of the $155 billion in market cap of the stable coin. And precisely, we keep just on top of the single reserves of the stablecoin, of the 100% of reserves of the USDT stablecoin, we keep around $6 billion in excess, right? Compared to the standard banking system that usually goes in fractional reserve up to 90%. So they keep only 10% of liquid assets. Tether has like 100 and something percent, like 105 percent of liquid assets as reserves of the stable coin. On top of that, we have another 15 billion dollars as a group equity to add." [-Paolo Ardoino on *Bankless*](https://banklesscom.beehiiv.com/p/the-stablecoin-king-tether-ceo-paolo-ardoino)
+
+20.225 &emsp; "Remember 2023 when you know our major competitor almost died because of Silicon Valley Bank and Silvergate signature, all targeted by the Operation Choke Point 2.0, but nevertheless almost killed our competitor." [-Paolo Ardoino on *Bankless*](https://banklesscom.beehiiv.com/p/the-stablecoin-king-tether-ceo-paolo-ardoino)
+
+20.226 &emsp; "But you know I just I just want to applaud the the efforts that have been done by by Senator Hagerty, Lummis and all the others David Sacks, Bo Hines." [-Paolo Ardoino on *Bankless*](https://banklesscom.beehiiv.com/p/the-stablecoin-king-tether-ceo-paolo-ardoino)
+
+20.23 &emsp; "I view our role, specifically my office, as being like an administrator and/or sherpa between White House policy, industry, interagency activity and what's happening on Capitol Hill" [-Bo Hines](https://www.theblock.co/news/regulation/2025-04-04-three-months-in-bo-hines-on-quarterbacking-the-white-houses-crypto-strategy-349632)
+
+20.231 &emsp; "We created them (a bitcoin reserve and crypto stockpile) separately for a reason and that reason is because bitcoin is unique. Bitcoin is the grandfather." [-Bo Hines](https://www.theblock.co/news/regulation/2025-04-04-three-months-in-bo-hines-on-quarterbacking-the-white-houses-crypto-strategy-349632)
+
+20.232 &emsp; In response to a Coindesk question about how much Bitcoin should be in the US Strategic Bitcoin Reserve, Bo Hines [says](https://cointelegraph.com/news/us-bitcoin-reserve-plans-continue-donald-trump-bo-hines) "As much as we can possibly get."
+
+20.24 &emsp; "In order for their stablecoins to trade among U.S. users, under the latest version, foreign stablecoin issuers will have their nation's regulatory regime assessed by the Treasury and other banking regulators for comparability with the U.S." [-Brady Dale, "Latest Senate stablecoin bill addresses foreign issuers, national security safeguards" *Axios*](https://archive.is/RqM1x)
+
+20.241 &emsp; "The Trump administration, for example, could strike a reciprocity agreement with the Bukele regime in El Salvador, where Tether is based, allowing Tether full access to the U.S. market while sidestepping the requirements of the bill." [-Democratic Staff of the Senate Banking Committee Outline Critical Ammendments to Fix *The GENIUS Act*](https://www.banking.senate.gov/imo/media/doc/genius_act_analysis_6925.pdf) 
+
+20.242 &emsp; "Similarly, the OCC is not providing a safe harbor for foreign affiliates that operate under a comparable regime because these are determinations of the Department of the Treasury that have yet to be made." [-Federal Register](https://www.govinfo.gov/content/pkg/FR-2026-10-23/html/2026-21706.htm)
+
+20.25 &emsp; "Hines, who President Donald Trump hired as executive director of the Presidential Council of Advisers for Digital Assets, told CoinDesk in an interview that the procedures are being ironed out to move legislation on regulating stablecoin issuers, and the crypto advocates in the White House and Congress will quickly pivot to the bigger bill that will set a full regulatory regime for U.S. crypto markets." [-Jesse Hamilton, "Trump's Crypto Sherpa Bo Hines Says Crypto Legislation on Target for Quick Completion" *CoinDesk* 30 April 2025](https://web.archive.org/web/20250512151544/https://www.coindesk.com/consensus-toronto-2025-coverage/2025/04/30/trumps-crypto-sherpa-bo-hines-says-crypto-legislation-on-target-for-quick-completion)
+
+20.251 &emsp; "We view bitcoin as digital gold, and we want to accumulate as much as we can." [-Bo Hines](https://web.archive.org/web/20250512151544/https://www.coindesk.com/consensus-toronto-2025-coverage/2025/04/30/trumps-crypto-sherpa-bo-hines-says-crypto-legislation-on-target-for-quick-completion)
+
+20.252 &emsp; "The then-29-year-old White House aide, a North Carolina entrepreneur and crypto investor who ran unsuccessful congressional campaigns as a Republican in 2022 and 2024, became the administration’s self-described “bully” on the bill. As negotiations neared the finish line, Hines said that a provision Tether wanted was a “red line” for the White House, according to three other people familiar with the matter." [-Anthony Cormier, David Kocieniewski, and Annie Massa, "How Tether Benefited as Trump Insiders Shaped First US Crypto Law" *Bloomberg* 22 July 2026](https://archive.is/agHnj)
+
+20.253 &emsp; "In negotiations, he told people that Tether was important to the White House and Republicans should stand firm. Keeping the three-year grace period was a “red line,” Hines said, according to three people familiar with his conversations." [-Anthony Cormier, David Kocieniewski, and Annie Massa, "How Tether Benefited as Trump Insiders Shaped First US Crypto Law" *Bloomberg* 22 July 2026](https://archive.is/agHnj)
+
+20.26 &emsp; A 10 March 2025 version of the GENIUS Act requires that US digital-asset service providers only offer qualifying stablecoins (ie not USDT) within 18 months of the bill's passage, however by 1 May, this grace-period was extended to three years.
+
+20.261 &emsp; "In general.--Except as provided in subsection (c) and section 18, beginning on the date that is 3 years after the date of enactment of this Act, it shall be unlawful for any digital asset service provider to offer or sell a payment stablecoin to a person in the United States, unless the payment stablecoin is issued by a permitted payment stablecoin issuer." [-S. 1582 "A Bill To provide for the regulation and of payment stablecoins, and for other purposes"](https://www.govinfo.gov/content/pkg/BILLS-119s1582pcs/html/BILLS-119s1582pcs.htm)
+
+20.27 &emsp; On 17 June 2025, The GENIUS Act (P.L. 119-27) [is passed](https://www.everycrsreport.com/reports/R49351.html#_Toc240544941) on a final vote of 68-30 by the Senate 
+
+20.28 &emsp; On 17 July 2025, it [is passed](https://www.everycrsreport.com/reports/R49351.html#_Toc240544941) by the House 308-122 without amendment.
+
+20.29 &emsp; President Donald Trump [signs](https://www.whitehouse.gov/briefings-statements/2025/07/the-president-signed-into-law-s-1582/) the GENIUS Act into law on 18 July 2025.
+
+20.3 &emsp; "Where's Bo Hines?" [-Donald Trump, during the signing of the GENIUS Act](https://archive.is/nfiDU#selection-2513.69-2513.89)
+
+20.31 &emsp; 22 December 2024 Trump [appoints](https://www.presidency.ucsb.edu/documents/statement-president-elect-donald-j-trump-announcing-science-and-technology-team) Bo Hines to be Executive Director of the Presidential Council of Advisers for Digital Assets.
+
+20.311 &emsp; "...Additionally, Bo Hines will be the Executive Director of the Presidential Council of Advisers for Digital Assets (the "Crypto Council"), a new advisory group composed of luminaries from the Crypto industry, and chaired by our Crypto Czar, David Sacks. Bo is a graduate of Yale University, and Wake Forest University Law School. In his new role, Bo will work with David to foster innovation and growth in the digital assets space, while ensuring industry leaders have the resources they need to succeed. Together, they will create an environment where this industry can flourish, and remain a cornerstone of our Nation's technological advancement." [-Donald Trump](https://truthsocial.com/@realDonaldTrump/posts/113698639577293090)
+
+20.312 &emsp; Hines was a "two-time Republican congressional candidate, who had never held a formal business role in the tight-knit crypto sector" [-Jessica Matthews and Leo Schwartz, "Trump's senior crypto advisor donated $1M in campaign advertisements to top Trump super PAC one week before election" *Fortune* 14 April 2026](https://fortune.com/2025/04/14/trump-senior-crypto-advisor-donated-1m-campaign-advertisements-maga-super-pac-week-before-election/)
+
+20.313 &emsp; "Four years after he graduated from Yale, Hines ran for the House in a North Carolina district in the Raleigh area with an endorsement from Trump, making it to the general election before he lost in 2022." [-Jessica Matthews and Leo Schwartz, "Trump's senior crypto advisor donated $1M in campaign advertisements to top Trump super PAC one week before election" *Fortune* 14 April 2026](https://fortune.com/2025/04/14/trump-senior-crypto-advisor-donated-1m-campaign-advertisements-maga-super-pac-week-before-election/)
+
+20.314 &emsp; "Two years later, in 2024, he lost in the primary in a different district." [-Jessica Matthews and Leo Schwartz, "Trump's senior crypto advisor donated $1M in campaign advertisements to top Trump super PAC one week before election" *Fortune* 14 April 2026](https://fortune.com/2025/04/14/trump-senior-crypto-advisor-donated-1m-campaign-advertisements-maga-super-pac-week-before-election/)
+
+20.32 &emsp; "Prior to politics Hines played college football as a wide receiver for North Carolina State and Yale. He received a law degree from Wake Forest University in 2022, and is 29 years old." [-Unchained Crypto](https://unchainedcrypto.beehiiv.com/p/who-will-be-on-the-crypto-council)
+
+20.321 &emsp; "Hines became interested in crypto when he played football in the 2014 Bitcoin St. Petersburg Bowl for North Carolina State during his freshman year in college. He bought bitcoin shortly afterwards and became a "pretty avid trader." [-Sarah Wynn, "Three months in: Bo Hines on quarterbacking the White House's crypto strategy" *The Block*](https://www.theblock.co/news/regulation/2025-04-04-three-months-in-bo-hines-on-quarterbacking-the-white-houses-crypto-strategy-349632)
+
+20.3211 &emsp; "Today is camp report date! With that, I will be turning off social media until the seasons over! See you all at Carter-Finley! #timetowin" [Bo Hines, 29 September 2014](https://web.archive.org/web/20140929100236/https://twitter.com/BoHines)
+
+20.322 &emsp; "Bo plans to run for office in his home state of North Carolina shortly after graduating from law school." [-BoHines.com](https://web.archive.org/web/20180820182039/https://www.bohines.com/)
+
+20.323 &emsp; "After my freshman year, I transferred to Yale University to study political science and to learn more about government. I witnessed the legislative process first-hand as an intern on Capitol Hill and studied local issues as an intern for Lieutenant Governor Dan Forest." [-bo4nc.com](https://web.archive.org/web/20210126180421/https://bo4nc.com/about)
+
+20.324 &emsp; "I loved the school and staff and it was close to home," Hines said of N.C. State. "But ultimately I knew I wanted to have a political career and I felt like Yale would give me the best opportunity to do that one day." [-Desmond Conner, "Yale Wide Receiver Hines Finally Healthy" *The Courant* 14 August 2017](https://web.archive.org/web/20220101021214/https://www.courant.com/sports/college/hc-yale-football-bo-hines-feature-0815-20170814-story.html)
+
+20.34 &emsp; "Bo is a steadfast ally of the #crypto industry. During his visit to the @BlockchainAssn HQ earlier this year, we were impressed by his deep understanding of #crypto, #bitcoin & his commitment to fostering innovation." [-Dan Spuller](https://x.com/DanSpuller/status/1870971234080657687)
+
+20.341 &emsp; "Spuller told Unchained that Hines met with the Blockchain Association as a candidate for Congress in the primary this year, and that he did not know that he was being considered for a role on the Crypto Council." [-Unchained Crypto](https://unchainedcrypto.beehiiv.com/p/who-will-be-on-the-crypto-council)
+
+20.35 &emsp; "Mr. Hines entered government service in March of 2025 and filed his initial “new entrant” public financial disclosure report on June 24, 2025. Mr. Hines reported a single IRA, salary from his time with Today is America, LLC (which he reported ended in 2024), and an interest in Nxum Group, LLC, which was described as a media consulting group. Mr. Hines reported having a position with Nxum up until January 1, 2025. He also reported a financial interest in the fund valued at $25-$50 million. In an endnote, Mr. Hines disclosed that Nxum held four companies: Kiwi Bot; Intersect Technologies; Today is America, LLS; and Kapsul. Mr. Hines did not individualize the value or income derived from these underlying holdings." [-Democracy Defenders Fund, "RE: Request for Conflict of Interest Investigation into Bo Hines, Former Executive Director for Presidential Council of Advisors for Digital Assets" 9 November 2026](https://www.democracydefendersfund.org/wp-content/uploads/2026/11/110926_DDF_Bo-Hines.-Conflict-of-Interest-Request-for-Investigation-.pdf)
+
+20.351 &emsp; "Tether is by far and away the most important private public partnership the US government has. We're buying more treasuries than anyone else in the private sector. It makes us less reliant on foreign adversaries in order to purchase our debt." [Bo Hines](https://www.iheart.com/podcast/1119-bloomberg-talks-116249773/episode/tether-ceo-paolo-ardoino-tether-usa-ceo-bo-hines-talk-stablecoin-294739882/)
+
+20.4 &emsp; "Hines says he translated his experience running for office into his work at Charlotte-based Nxum." [-Jessica Matthews and Leo Schwartz, "Trump's senior crypto advisor donated $1M in campaign advertisements to top Trump super PAC one week before election" *Fortune* 14 April 2026](https://fortune.com/2025/04/14/trump-senior-crypto-advisor-donated-1m-campaign-advertisements-maga-super-pac-week-before-election/)
+
+20.41 &emsp; NXUM's clients include [Kush Kriminals](https://web.archive.org/web/20230511004149/https://www.kushkriminals.com/), Today is America, and Kiwi Bot.
+
+20.411 &emsp; In 2020, Today is America's website [is mostly](https://web.archive.org/web/20201103235248/https://www.todayisamerica.com/) a clothing store.
+
+20.4111 &emsp; In 2021, Today is America's website [describes itself as](https://web.archive.org/web/20210924070123/https://www.todayisamerica.com/) "one of the fastest growing Gen-Z organizations in the country with over 200 content creators."
+
+20.4112 &emsp; Bo Hines is [not listed](https://web.archive.org/web/20210923212337/https://www.todayisamerica.com/about) on Today is America's about page in 2021.
+
+20.4113 &emsp; On 2 March 2023, Bo Hines [posts](https://x.com/BoHines/status/1631338997971656716) a video announcing that he is the CEO of Today is America.
+
+20.41131 &emsp; Also on 2 March 2023, Today is America [announces](https://x.com/TodayisAmerica/status/1631342854462218242) that "Today is America is proud to have acquired Students for Trump."
+
+20.4114 &emsp; On 23 October 2024, Bo Hines [authors](https://www.todayisamerica.com/article/students-for-trump-press-release) a press release for Students for Trump announcing that they are teaming up with Restore the Republic for a final push in the 2024 election.
+
+20.41141 &emsp; The press release [says](https://www.todayisamerica.com/article/students-for-trump-press-release) "Restore the Republic is a community-driven crypto project on the Solana blockchain focused on promoting civic engagement, protecting American values, and supporting efforts to educate the electorate about the importance of informed participation in our democracy."
+
+20.4115 &emsp; In August of 2024, Eric Trump [tweeted](https://x.com/EricTrump/status/1820906993802211751): "I have truly fallen in love with Crypto / Defi. Stay tuned for a big announcement...@Trump @realDonaldTrump @DonaldJTrumpJr"
+
+20.41151 &emsp; On 8 August 2024, Ryan Fournier [tweets](https://web.archive.org/web/20260515164337/https://www.coindesk.com/markets/2024/08/08/a-trump-themed-token-soars-then-dives-95-after-his-son-dashes-hope-the-former-president-backed-it): "Hearing word that @RestoretheRep is the official trump coin. Shot to 100 million market cap in an hour. wow. $RTR"
+
+20.41152 &emsp; Also on 8 August 2024, Eric Trump quote tweets Fournier's tweet and [says](https://x.com/EricTrump/status/1821606887806406671): "This is absolutely false"
+
+20.41153 &emsp; Ryan Fournier [tweets](https://x.com/RyanAFournier/status/1821612171220136339): "I was told by sources that Don Jr. would be backing this token. That is why I said rumor-Im not a big crypto guy and I was not in any way involved in this project."
+
+20.41154 &emsp; bagzybagz1321 [tweets](https://web.archive.org/web/20260515164337/https://www.coindesk.com/markets/2024/08/08/a-trump-themed-token-soars-then-dives-95-after-his-son-dashes-hope-the-former-president-backed-it) about the launch: "Spent 6 years in this space building an impeccable reputation. Flew to meet with Don Jr to advise. They picked the launch date and time. Then hard rugged us 5 mins after we were told they were tweeting. Was one of the hottest launches ever prior to that. I am so sorry everyone"
+
+20.41155 &emsp; Lookonchain [tweets](https://x.com/lookonchain/status/1821618713873018939): "5 Insider Wallets Earned Over $4M on $RTR in Just 6 Hours! $RTR is a new #MEMEcoin created 6 hours ago. 5 wallets spent ~5,580 $SOL ($882K) to buy 104.64M $RTR the first time $RTR opened trading, and sold 92.77M $RTR for 31,994 $SOL ($5.05M), making 26,414 $SOL ($4.17M). These 5 wallets were all newly created today, withdrew funds from #Coinbase and #Bybit, and only bought $RTR, which is obviously insiders." 
+
+20.4116 &emsp; 20.411 &emsp; “I jumped into the political arena at a young age,” he said. “I think that we were just a little bit frustrated with some of the archaic ways in which people advertise in that space.” [-Bo Hines, attributed by Jessice Matthews and Leo Schwartz, "Trump's senior crypto advisor donated $1M in campaign advertisements to top Trump Super PAC one week before election" *Fortune* 14 April 2025](https://archive.is/sV18I)
+
+20.412 &emsp; "Since taking his White House role, Hines is a non-acting partner at Nxum, and he says that the firm’s political work is now handled by the firm’s other two general partners, one of whom is his father." [-Jessica Matthews and Leo Schwartz, "Trump's senior crypto advisor donated $1M in campaign advertisements to top Trump super PAC one week before election" *Fortune* 14 April 2026](https://fortune.com/2025/04/14/trump-senior-crypto-advisor-donated-1m-campaign-advertisements-maga-super-pac-week-before-election/)
+
+20.42 &emsp; NXUM Group LLC [donates](https://docquery.fec.gov/pdf/521/202412059731740521/202412059731740521.pdf) $1 million to Make America Great Again Inc (Trump's PAC) on 29 October 2024.
+
+20.421 &emsp; Donald Trump wins re-election on 5 November 2024.
+
+20.43 &emsp; "Just one week before the 2024 presidential election, the growth investment firm Hines cofounded, Nxum Group, donated $1 million in pro-Trump campaign billboard advertisements to the $400 million Super PAC Make America Great Again Inc., according to Federal Election Commission filings. Hines, who confirmed he oversaw all of Nxum’s work in the political space, declined to provide more details about the donations and advertisements, saying only that his company helped on the 'marketing side.'" [-Jessica Matthews and Leo Schwartz, "Trump's senior crypto advisor donated $1M in campaign advertisements to top Trump super PAC one week before election" *Fortune* 14 April 2026](https://fortune.com/2025/04/14/trump-senior-crypto-advisor-donated-1m-campaign-advertisements-maga-super-pac-week-before-election/)
+
+20.44 &emsp; Hines had started Nxum, a small consulting firm, with his father and another partner, [Gary Dennis](https://www.linkedin.com/in/gary-dennis-25ba424) around 2022. Each owned one-third. He stepped back from day-to-day management of the company when he joined the administration in early 2025 but kept his ownership stake, his government ethics disclosures show.
+https://archive.is/nfiDU
+
+20.441 &emsp; Todd Hines founded H3 Sportsgear in 1995, and "quickly became the nation's leading retail headwear and accessories provider." [-Todd Hines biography on NXUM Capital Team page](https://web.archive.org/web/20250915083420/https://www.nxumcapital.com/team/todd-hines)
+
+20.442 &emsp; Hines then launched Wild Sports which became "the dominant retail supplier of licensed outdoor games and furniture, capturing over 80% market share in the tailgating and outdoor games sector." [-Todd Hines biography on NXUM Capital Team page](https://web.archive.org/web/20250915083420/https://www.nxumcapital.com/team/todd-hines)
+
+20.443 &emsp; "In 2020, Hines pursued his passion for high-end automobiles by founding Mulinaro Motorcars, a luxury auto dealership designed to redefine the consumer buying experience. The company generated $55 million in sales in its first year." [-Todd Hines biography on NXUM Capital Team page](https://web.archive.org/web/20250915083420/https://www.nxumcapital.com/team/todd-hines)
+
+20.444 &emsp; "Hines exchanged Signal messages showing that while he was in the White House, he took part in a group chat with his company partners, where he discussed legislative developments and relayed Genius Act talking points as his partners were communicating with Tether’s chief executive." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.45 &emsp; As of 17 September 2025, NXUM Capital's Chief Investment Officer was Nav Sing. "He has held senior positions at firms such as Goldman Sachs, PIMCO, and Guggenheim Partners, and has managed portfolios ranging from several billion dollars to over $200 billion." [-Nav Singh biography on NXUM Capital Team page](https://web.archive.org/web/20250917023457/https://www.nxumcapital.com/team/nav-singh)
+
+20.451 &emsp; The Wall Street Journal claims that Nav Singh was [formerly known](https://archive.is/nfiDU#selection-2657.179-2657.209) as Navnoor Kang.
+
+20.4511 &emsp; "A 2015 Pensions & Investments conference profile lists a speaker named Navnoor Kang: "co-head of investment grade corporate credit at Guggenheim Partners… Portfolio Management Associate at PIMCO and Goldman Sachs. B.A. in Economics from Columbia University, 2003. If an identical education and work history was not enough, a [Backstage acting profile](https://www.backstage.com/tal/navnoor-kang/) lists the full name Navnoor Singh Kang with a headshot that matches the man shown on NXUM's website (before NXUM deleted it).  In fact, the NXUM profile headshot is taken by a photographer who specializes in actor headshots." [-Cory Klippsten](https://x.com/CorySwan/status/2110770757022130661)
+
+20.4512 &emsp; *The Wall Street Journal* [reports](https://archive.is/12Dyc#selection-741.0-741.183): "Fired from Guggenheim in early 2013 for violating the firm’s policies on reporting entertainment expenses, Mr. Kang landed a senior role at the New York retirement fund a year later." 
+
+20.4513 &emsp; Navnoor Singh Kang played ANF Officer 1 in the 2021 drama [*Sand and Snow*](https://www.imdb.com/title/tt7675140/) and Rubin Constantino in the 2019 drama [*Jacob's Honor 2*](https://www.imdb.com/title/tt7675140/)
+
+20.4514 &emsp; "In 2016, Kang was indicted by the U.S. Attorney for the Southern District of New York.  He had been Director of Fixed Income at the $207 billion New York State pension fund.  Brokers lavished him with cocaine, crack cocaine, prostitutes, a $17,400 Panerai watch, a $4,200 Hermès bracelet for a girlfriend, VIP concert tickets, and luxury ski vacations. In return, he steered over $2 billion in public pension money to their firms."
+
+20.452 &emsp; Navnoor Kang [was head of fixed income](https://archive.is/RxJfJ#selection-699.0-699.106) at the New York State Common Retirement Fund until early 2016.
+
+20.4521 &emsp; While in this position, U.S. prosecutors [allege](https://archive.is/RxJfJ#selection-721.16-721.300) "that salespeople lavished Mr. Kang with everything from prostitutes and cocaine to getaway weekends, including a ski trip to Utah, and a luxury watch in return for Mr. Kang directing trades their way." 
+
+20.453 &emsp; In November 2017, Kang "appeared in federal court and pleaded guilty to conspiracy to commit securities fraud and honest-services wires fraud, under a law that makes it a crime to deprive someone of 'the intangible right of honest services.'" [-Justin Baer, "Behind the Fall of a New York State Pension Fund Executive" *The Wall Street Journal* 8 November 2017](https://archive.is/RxJfJ#selection-699.108-699.325)
+
+20.454 &emsp; "Mr. Kang admitted in court that he received some of the perks described by prosecutors, including a Utah ski trip, a luxury watch, dinners and concert tickets. He has denied taking money for drugs and prostitutes." [-Justin Baer, "Former New York Pension-Fund Executive Sentenced to 21 Months in Prison" *The Wall Street Journal* 12 July 2018](https://archive.is/12Dyc#selection-827.0-827.213)
+
+20.4541 &emsp; "U.S. prosecutors had sought at a prison term of at least 10 years for Mr. Kang, arguing in a filing earlier this year that the punishment was “warranted in this matter in light of Mr. Kang’s egregious conduct, his flagrant abuse of his position of public trust, and his pervasive obstruction of justice."  [-Justin Baer, "Former New York Pension-Fund Executive Sentenced to 21 Months in Prison" *The Wall Street Journal* 12 July 2018](https://archive.is/12Dyc#selection-831.0-834.0)
+
+20.4542 &emsp; Navnoor Kang was [sentenced](https://archive.is/12Dyc) to 21 months in prison.
+
+20.4543 &emsp; “I ask the court to give me the opportunity to rebuild my life,” Mr. Kang said. [-Justin Baer, "Former New York Pension-Fund Executive Sentenced to 21 Months in Prison" *The Wall Street Journal* 12 July 2018](https://archive.is/12Dyc#selection-733.0-733.79)
+
+20.5 &emsp; "In April 2025, while Hines was leading the administration’s push for the Genius Act, his father and their Nxum co-owner, Dennis, traveled to New York to meet Ardoino, the Tether chief, at a hotel near Central Park, according to a person who attended the meeting." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.51 &emsp; A person named Peter Vincer [set up](https://archive.is/nfiDU#selection-2807.0-2807.116) the meeting, according to The Wall Street Journal.
+
+20.511 &emsp; On 22 December 2024, the day Trump announces Hines appointment as crypto advisor, Peter Vincer [tweets](https://x.com/PeterVincer/status/1871051502737051717): "Dont underestimate Bo Hines. Look what he pulled off already!!" 
+
+20.512 &emsp; [Peter Vincer](https://x.com/PeterVincer) founder of [Notorious LLC](https://notorious.llc/), "A Swiss army knife for brands, companies, and personalities alike." 
+
+20.513 &emsp; "Vincer after the meeting sent Ardoino a “Tether Comprehensive Brand Plan,” that said Nxum would lead a “strategic lobbying and a full scale public relations and media awareness campaign” for Tether, according to a copy of the draft plan reviewed by the Journal." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.514 &emsp; "Tether agreed to pay Vincer’s company $415,000 a month, in six-month installments, for a minimum of two years. Tether sent its first $2.49 million payment on May 11, 2025, according to messages and blockchain payment records."
+
+20.5141 &emsp; On May 11, 2025, 0x77134cbC06cB00b66F4c7e623D5fdBF6777635EC, an address labeled as “Bitfinex: Hot Wallet” on Etherscan, sent $2.49 million in USDT to 0x4b3e4956a5Bf253Cf28f8cf9b9F71BfD100E98Fd across two transactions, with the $1 test transaction actually occurring the day before. [-"Tether paid Bo Hines' company while he was at White House, WSJ" *Protos* 15 October 2026](https://protos.com/tether-paid-bo-hines-company-while-he-was-at-white-house-wsj/)
+
+20.5142 &emsp; Following [this](https://protos.com/tether-paid-bo-hines-company-while-he-was-at-white-house-wsj/), all but $498,000 was transferred to 0xA6078664175FCfb093989EC778C03FAe58170814.
+
+20.515 &emsp; "Tether sent subsequent payments—which occurred after Bo Hines had left the White House—directly to Nxum. Blockchain records show Nxum-controlled wallets received two $2.49 million USDT payments directly from Bitfinex, in December 2025 and April 2026. The Nxum-controlled wallets sent a portion of each payment to Vincer and broke up the remaining amount three ways." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.516 &emsp; "Vincer told the Journal he served as an intermediary for Nxum’s deal with Tether. He transferred the contract directly to Nxum after Bo Hines left the administration." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.517 &emsp; "Everyone has agreed that you are never to be f--ed." [-Bo Hines, in a Signal message to Peter Vincer, according to Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.5171 &emsp; Peter Vincer's Notorious LLC site [lists](https://notorious.llc/) USAT in a section titled "Trusted by - Clients & collaborators - Current partners, and a partial roll of former major clients. Many of our most significant engagements stay private."
+
+20.5172 &emsp; "In August 2026, Nxum offered Vincer $311,000 plus 21% of a coming Tether payment if he agreed never to discuss his dealings with Nxum, Tether, Dennis, or Todd or Bo Hines, according to a copy of the agreement. He said he didn’t sign." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.518 &emsp; "Around the same time, after the Journal began questioning people in Nxum’s orbit, Dennis accused Vincer of telling 'lies' to the press about their business agreement. 'Mistake,' Dennis texted him." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.52 &emsp; "According to an investor presentation reviewed by the Journal, Nxum had circulated plans under which Tether would acquire a 25% stake in the consulting firm for $56 million." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.521 &emsp; "Nxum has continued to expand its relationship with Tether. In recent months, it has begun circulating a pitch deck to potential investors that says Tether, the “anchor investor,” will buy a 25% stake in Nxum for $56 million. Nxum, which is offering to sell 10% to other investors, says it is the “strategic media infrastructure layer behind Tether” and says the founders will keep 65% of the company."
+
+20.522 &emsp; "A Nxum representative said that when Hines was working in the White House, he wasn’t aware that Nxum had business dealings with Tether and wasn’t involved in them. The representative said Hines “did not receive any Tether-derived funds during that period, and had no economic relationship of any kind with Tether while serving in the White House,” and that he didn’t engineer an arrangement for a position at Tether." [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.6 &emsp; Nxum has also remained active in politics, helping launch in September 2025 the pro-crypto Fellowship PAC, which is chaired by Spiro, Tether’s head of government affairs. The organization has raised at least $11 million from Cantor Fitzgerald and others, according to federal disclosures. The PAC has paid more than $6.5 million to Nxum for issue advocacy advertising, among other services, the disclosures show. [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.61 &emsp; Dennis messaged an associate as they were preparing a marketing campaign before the PAC was announced. The PAC’s ties to Tether and Nxum weren’t to be advertised. “Again, no link to Tether, Nxum, Bo,” he wrote. [-Sam Kessler, "He Crafted a Crypto Law for Trump - as His Company Got Millions from a Crypto Giant" *The Wall Street Journal* 14 October 2026](https://archive.is/nfiDU)
+
+20.62 &emsp; The Fellowship PAC is [created](https://docquery.fec.gov/pdf/436/202508079789412436/202508079789412436.pdf) on 07 August 2025.
+
+20.621 &emsp; Under "Name of Any Connected Organization, Affiliated Committee, Joint Fundraising Representative, or Leadership PAC Sponsor" they [list](https://docquery.fec.gov/pdf/436/202508079789412436/202508079789412436.pdf) "NONE"
+
+20.622 &emsp; The Fellowship PAC's [treasurer](https://docquery.fec.gov/pdf/436/202508079789412436/202508079789412436.pdf) is Mitchell Nobel.
+
+20.6221 &emsp; Marcus Evans Global Financial Markets Intelligence conference on Digital Asset Risk Management and Operations [lists](https://www.marcusevans.com/conferences/digitalassetrisk) Mitchell Nobel as Director of Digital Asset Strategy and Policy at Cantor Fitzgerald.
+
+20.63 &emsp; The Fellowship PAC [publishes](https://www.prnewswire.com/news-releases/the-fellowship-pac-launches-with-over-100-million-committed-to-protect-americas-leadership-in-innovation-and-transparency-302556687.html) a press release that says "The Fellowship PAC, a new independent-expenditure PAC, today announced over $100 million commitment to back pro-innovation, pro-crypto candidates who will safeguard America's role as the global leader in digital assets and entrepreneurship."
+
+20.631 &emsp; "It’s worth noting, however, that the Fellowship PAC has only filed its registration paperwork so far. The gap between pledged money and official reports leaves questions about how much cash the PAC has actually banked." [-Vince Dioquino, "Fellowship PAC Launches with $100M to Advance Crypto Policy Goals" *Decrypt* 16 September 2025](https://decrypt.co/339641/fellowship-pac-100m-crypto-policy-goals)
+
+20.6311 &emsp; On 16 September 2025, their website [consists](https://web.archive.org/web/20250916193801/https://thefellowshippac.com/) solely of a contact form and a copyright. 
+
+20.6312 &emsp; Their email [is listed](https://web.archive.org/web/20250916193801/https://thefellowshippac.com/) as thefellowshippac@gmail.com
+
+20.6313 &emsp; The Fellowship PAC [reported](https://docquery.fec.gov/pdf/734/202601309795180734/202601309795180734.pdf) spending $0 and receiving $0 in 2025.
+
+20.64 &emsp; Cantor Fitzgerald [donates](https://docquery.fec.gov/pdf/550/202604159857299550/202604159857299550.pdf) $10 million to the Fellowship PAC.
+
+20.65 &emsp; Fellowship PAC [pays](https://docquery.fec.gov/pdf/550/202604159857299550/202604159857299550.pdf) NXUM Group LLC $1 million on 21 January 2026.
+
+20.651 &emsp; Fellowship PAC [pays](https://docquery.fec.gov/pdf/550/202604159857299550/202604159857299550.pdf) NXUM Group LLC $2 million on 26 January 2026.
+
+20.652 &emsp; On 7 April 2026, Fellowship PAC [spends](https://election.org/political-ad/fellowship-pac-supports-clay-fuller-2026-04-06-0mh9651) $300,000 in support of Clay Fuller, candidate for U.S. House - Georgia District 14.
+
+20.6521 &emsp; The [payee](https://election.org/political-ad/fellowship-pac-supports-clay-fuller-2026-04-06-0mh9651) is NXUM Group LLC for advertising services.
+
+20.66 &emsp; Tether [names](https://www.theblock.co/news/ecosystems/2026-04-01-crypto-super-pac-names-tether-exec-chairman-as-stablecoin-debate-in-d-c-intensifies-396081) Jesse Spiro, Tether US VP of Regulatory Affairs, as chairman of the PAC.
+
+20.67 &emsp; On 12 January 2026, Anchor Labs Inc [donates](https://docquery.fec.gov/pdf/550/202604159857299550/202604159857299550.pdf) $1 million to the Fellowship PAC.
+
+20.671 &emsp; "Anchorage Digital" refers to the services that are offered through the wholly-owned subsidiaries of Anchor Labs, Inc., a Delaware corporation." [-anchorage.com/legal](https://www.anchorage.com/legal)
+
+20.6711 &emsp; On 15 September 2025, Anchorage Digital [published](https://www.anchorage.com/press-room/tether-selects-anchorage-digital-set-new-standard-u-s-stablecoins) this press release "Tether Selects Anchorage Digital to Set New Standard for U.S. Stablecoins" announcing that "Together [with Tether], we are launching a new, GENIUS Act-compliant stablecoin for the U.S. marketplace, USA₮—issued from Anchorage Digital Bank NA, the first and only U.S. federally chartered digital asset bank.
+
+20.6712 &emsp; On 11 March 2025, Cantor Fitzgerald [partnered](https://www.prnewswire.com/news-releases/cantor-fitzgerald-partners-with-digital-asset-custodians-anchorage-digital-and-copperco-to-support-bitcoin-financing-business-302397938.html) with Anchorage Digital to "support Bitcoin financing business."
+
+20.67121 &emsp; Cantor Fitzgerald [says](https://www.prnewswire.com/news-releases/cantor-fitzgerald-partners-with-digital-asset-custodians-anchorage-digital-and-copperco-to-support-bitcoin-financing-business-302397938.html) Anchorage Digital and Cooper.co will "serve as collateral managers and custodians for the firm's new global Bitcoin financing business, which will provide leverage to institutional investors who hold Bitcoin.
+
+20.672 &emsp; "The issuer of USA₮ is Anchorage Digital Bank, N.A., America’s first federally regulated stablecoin issuer." [-Tether Announces the Launch of USAT, the Federally Regulated, Dollar-Backed Stablecoin, Made in America, 27 January 2026](https://tether.io/news/tether-announces-the-launch-of-usat-the-federally-regulated-dollar-backed-stablecoin-made-in-america/)
+
+20.673 &emsp; In February 2026, Tether [announces](https://tether.io/news/tether-announces-100-million-strategic-equity-investment-in-anchorage-digital/?trk=article-ssr-frontend-pulse_little-text-block) a $100 million "strategic equity investment" in Anchorage Digital.
+
+20.7 &emsp; On 12 September, Tether [unveils](https://tether.io/news/tether-unveils-usat-its-planned-u-s-regulated-dollar-backed-stablecoin-and-will-appoint-bo-hines-as-ceo-of-tether-usat/) planned U.S.-regulated, dollar backed stablecoin USAT.
+
+20.71 &emsp; Bo Hines [is appointed](https://tether.io/news/tether-unveils-usat-its-planned-u-s-regulated-dollar-backed-stablecoin-and-will-appoint-bo-hines-as-ceo-of-tether-usat/) as Tether USAT's "future Chief Executive Officer."
+
+20.711 &emsp; 16 days earlier Tether [mints](https://x.com/lookonchain/status/1960740824729444630) 1 billion tether tokens in one day. 
+
+20.712 &emsp; 24 days earlier, Tether [appoints](https://tether.io/news/tether-appoints-former-white-house-crypto-council-executive-director-bo-hines-as-strategic-advisor-for-digital-assets-and-u-s-strategy/) Bo Hines as Strategic Advisor for Digital Assets and US Strategy.
+
+20.7121 &emsp; "Well, look, you know, I've stepped down from my roles touching anything related to crypto in the White House, and you know, I felt like this was a fantastic opportunity to jump into the private sector and do exactly what the Genius Act intended to do, which was unsure the best developed in the space on shore, the brightest minds in." [-Bo Hines](https://www.iheart.com/podcast/1119-bloomberg-talks-116249773/episode/tether-ceo-paolo-ardoino-tether-usa-ceo-bo-hines-talk-stablecoin-294739882/)
+
+20.7122 &emsp; "Hines, who most recently served as Executive Director of the White House Crypto Council under President Donald Trump, will start with immediate effect to directly engage and coordinate Tether’s U.S. strategy and expansion as part of the Group’s core team." [-Tether press release](https://tether.io/news/tether-appoints-former-white-house-crypto-council-executive-director-bo-hines-as-strategic-advisor-for-digital-assets-and-u-s-strategy/)
+
+20.713 &emsp; 34 days earlier, Bo Hines [tweets](https://x.com/BoHines/status/1954281417158066392) "As I return to the private sector, I look forward to continuing my support for the crypto ecosystem as it thrives here in the United States."
+
+20.7131 &emsp; "Well, look, you know I had been in conversations with everyone in the industry over the course of the last eight months as we worked diligently on Genius to make sure it was the best product for the American people. And you know, it took my job very seriously in that way. We wanted diversity of thought. We wanted to hear from the entire ecosystem before we developed the product that would upend the financial system in a positive way." [Bo Hines](https://www.iheart.com/podcast/1119-bloomberg-talks-116249773/episode/tether-ceo-paolo-ardoino-tether-usa-ceo-bo-hines-talk-stablecoin-294739882/)
+
+20.7132 &emsp; "And then obviously we got into August resigned for my role. I had several interviews in which I said I was courting I was being courted by several different firms and receiving many different offers. I went through those offers and talked about those with my family and then decided this was the best place for me to build." [Bo Hines](https://www.iheart.com/podcast/1119-bloomberg-talks-116249773/episode/tether-ceo-paolo-ardoino-tether-usa-ceo-bo-hines-talk-stablecoin-294739882/)
+
+20.714 &emsp; "On behalf of the Company, we are all thrilled at his decision to join our Organization and to contribute to building our Once in a Century Company. Welcome Bo 🦾❤️" [-Paolo Ardoino](https://x.com/paoloardoino/status/1957752801330700507)
+
+20.715 &emsp; "Thrilled to join @tether! Huge thanks to @paoloardoino & the team for the warm welcome. Excited to help build an ecosystem of digital asset products that set the standard for compliance & innovation—empowering U.S. consumers and reshaping our financial system. The best is yet to come." [-Bo Hines](https://x.com/BoHines/status/1957759591619416511)
+
+20.716 &emsp; "Asked why he joined Tether, Hines cited the company’s role as a major purchaser of U.S. Treasuries: 'What they’re doing for the U.S. government is extremely important, just from a public‑private perspective,' Hines said. 'They are one of the largest purchasers of U.S. debt, which helps ensure we retain more control over our own economy.'" [-Jason Brett, "Tether CEO Paolo Ardoino And Advisor Bo Hines Discuss U.S. Stablecoins" *Forbes* 26 August 2025](https://archive.is/1QJjY)
+
+20.7161 &emsp; "Ardoino said the decision to bring Hines on board reflected respect for his ability to deliver complex legislation across party lines: 'When I heard Bo decided to move on from his government job, I was impressed by his ability to drive the GENIUS Act forward and position the U.S. to seize this opportunity,' said Ardoino." [-Jason Brett, "Tether CEO Paolo Ardoino And Advisor Bo Hines Discuss U.S. Stablecoins" *Forbes* 26 August 2025](https://archive.is/1QJjY)
+
+20.72 &emsp; On 27 January 2026, Tether [announces](https://tether.io/news/tether-announces-the-launch-of-usat-the-federally-regulated-dollar-backed-stablecoin-made-in-america/) the launch of USAT, "a federally regulated, dollar-backed stablecoin specifically to operate within the United States' new federal stablecoin framework established under the GENIUS Act." 
+
+20.721 &emsp; "USA₮ is issued by Anchorage Digital Bank, and is available to institutions and platforms alike.  USA₮ has been designed to operate within the GENIUS Act’s new federal stablecoin framework. U.S.-regulated exchanges and banking partners are being lined up to support broad access to USA₮ across the American financial ecosystem. Cantor Fitzgerald serves as the designated reserve custodian and preferred primary dealer, ensuring secure asset management and clear visibility into reserves from day one." [-Tether press release](https://tether.io/news/tether-announces-the-launch-of-usat-the-federally-regulated-dollar-backed-stablecoin-made-in-america/)
+
+20.722 &emsp; “Our focus is stability, transparency, and responsible governance, ensuring that the United States continues to lead in dollar innovation.” [-Bo Hines, CEO of Tether USAT](https://tether.io/news/tether-announces-the-launch-of-usat-the-federally-regulated-dollar-backed-stablecoin-made-in-america/)
+
+20.723 &emsp; "So we have expressly said a few times now that also USDT will be compliant with the Genius Act under the Foreign Issuer Protocol and there is a pathway in the GENIUS Act to make happen, and that's what that is focusing on. But at the same time, we felt the need to create a domestic stable coin in United States that is focusing on the actual needs of the US market. It is a very efficient market compared to all the emerging market developing countries, where USDT is leading the way into financial inclusion and growth and banking. The bank or the under bed. But while in the United States the landscape is different." [-Paolo Ardoino](https://www.iheart.com/podcast/1119-bloomberg-talks-116249773/episode/tether-ceo-paolo-ardoino-tether-usa-ceo-bo-hines-talk-stablecoin-294739882/) 
+
+20.73 &emsp; As of 3 November 2026, USAT [reports](https://usat.io/news/usat-reports-176-9-million-in-reserves-with-90-in-treasury-backed-assets/) $176.9 million in reserves, with 90% in treasury-backed assets.
+
+20.74 &emsp; On 18 November 2026, USAT [announces](https://usat.io/news/usat-expands-to-avalanche-broadening-access-to-regulated-digital-dollars/) that it is now live on Avalanche.
+
+20.75 &emsp; "And so you know, when I announced that I was resigning, I had received countless first from different firms. And again I'll point back to my prior comment. When I was looking at different opportunities, I said, well, hey, look, I have an opportunity now to do something that you know, I described as being extremely important when I was in my role, and that was on shore the most important players in the space." [-Bo Hines](https://www.iheart.com/podcast/1119-bloomberg-talks-116249773/episode/tether-ceo-paolo-ardoino-tether-usa-ceo-bo-hines-talk-stablecoin-294739882/)
+
+20.751 &emsp; "For the Hustle. For the Home. For You." [-usat.io](https://usat.io)
+
+20.76 &emsp; On 12 September 2025, [had agreed](https://www.sec.gov/Archives/edgar/data/2070457/000121390025087358/ea024779504ex99-3_twenty.htm) to join the board of Bitcoin treasury company, Twenty One Capital.
+
+20.761 &emsp; Bo Hines is [announced](https://www.sec.gov/Archives/edgar/data/2070457/000121390026037460/ea0280065-10k_twenty.htm) as a Director on the Board of Directors for Twenty One Capital.
+
+# 21 TWENTY ONE CAPITAL
+
+21.1 &emsp; "21st Century 21M Bitcoin = XXI" [-Paolo Ardoino](https://x.com/paoloardoino/status/1916019523213217956)
+
+21.11 &emsp; On 24 November 2024, Reuters [reports](https://www.reuters.com/business/finance/trump-pick-lutnicks-firm-talks-with-tether-2-billion-bitcoin-lending-project-2024-11-24/) that Lutnick is in talks with Tether to launch a $2 billion project to lend dollars to clients against Bitcoin. 
+
+21.12 &emsp; "In late November and early December 2024, representatives of Cantor and Tether, also representing Bitfinex, had ordinary course meetings to discuss various topics, including their existing relationship, where they also engaged in discussions regarding the formation and operation of a public company that would include holding and acquiring Bitcoin as part of its business operations, including the contribution by each of Tether and Bitfinex of 10,000 Bitcoin to such a business." [PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF CANTOR EQUITY PARTNERS, INC. AND PROSPECTUS FOR UP TO 315,116,673 SHARES OF CLASS A COMMON STOCK OF TWENTY ONE CAPITAL, INC.](https://www.cstproxy.com/cantorequitypartners/2025/proxy/images/Cantor_Equity_Partners_Inc-EGMProxy2025.pdf)
+
+21.13 &emsp; In late April [2025], a Cantor affiliate announced plans to team up with Tether and Masayoshi Son’s SoftBank Group to set up an almost $4 billion vehicle to buy Bitcoin, perhaps the most ambitious effort so far to mimic the model Saylor pioneered at MicroStrategy (now known as Strategy). [-Bloomberg](https://businessmirror.com.ph/2025/05/13/tethers-150b-cio-proved-himself-getting-cantor-backing/)
+
+21.131 &emsp; In January 2025, representatives of Cantor and SoftBank had a meeting to discuss various matters. At this meeting, Cantor mentioned the potential Business Combination to SoftBank and proposed that SoftBank participate in the proposed Business Combination by purchasing and contributing Bitcoin to the Company. [PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF CANTOR EQUITY PARTNERS, INC. AND PROSPECTUS FOR UP TO 315,116,673 SHARES OF CLASS A COMMON STOCK OF TWENTY ONE CAPITAL, INC.](https://www.cstproxy.com/cantorequitypartners/2025/proxy/images/Cantor_Equity_Partners_Inc-EGMProxy2025.pdf)
+
+21.132 &emsp; "Immediately following the Closing, Tether transferred to SoftBank 89,106,748 shares of Class A Common Stock and Class B Common Stock (the “SoftBank Shares”), and SoftBank paid Tether a consideration of $999,300,487.76, based on a formula described thereunder." [Twenty One Capital Form S-1 5 January 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026001285/ea0270549-s1_twenty.htm)
+
+21.14 &emsp; On 24 April 2025, Paolo Ardoino [tweets](https://x.com/paoloardoino/status/1915320066876284990): "So it begins... @tether + @SoftBank +@bitfinex + @Official_Cantor + @jackmallers announced Twenty One, a Bitcoin-native Company, expected to launch with over 42,000 Bitcoin and a mission to maximize Bitcoin Ownership Per Share."
+
+21.141 &emsp; Paolo Ardoino [goes on to say](https://x.com/paoloardoino/status/1915320066876284990): "Jack Mallers taking the helm of this new venture as CEO is truly epic. Pure perfection. 
+
+21.142 &emsp; And [also](https://x.com/paoloardoino/status/1915320066876284990): "And a big thank you goes to @BrandonLutnick and all the other bitcoiners who made this possible."
+
+21.15 &emsp; In a letter to Strike Investors, Mallers [says](https://x.com/jackmallers/status/1915805983974080687/photo/1) "Today, I'm excited to share that I have co-founded a separate company in partnership with Tether, SoftBank, and Cantor Fitzgerald: Twenty One."
+
+21.151 &emsp; "I will serve as Co-Founder and CEO of Twenty one while continuing to lead Strike." [-Jack Mallers](https://x.com/jackmallers/status/1915805983974080687/photo/1)
+
+21.1511 &emsp; "I have built my life, Strike included, around one principle: if Bitcoin wins, humanity wins. Every business decision I make starts with one question: Is this good for Bitcoin? Twenty One exists because I believe it is good for Bitcoin and, therefore, good for the world." [-Jack Mallers](https://x.com/jackmallers/status/1915805983974080687/photo/1)
+
+21.152 &emsp; "On February 7, 2025, representatives of Cantor and Tether met with Jack Mallers and Steven Meehan in the Bahamas, who were considered as the proposed Chief Executive Officer of Pubco and the proposed Chief Financial Officer of Pubco" [PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF CANTOR EQUITY PARTNERS, INC. AND PROSPECTUS FOR UP TO 315,116,673 SHARES OF CLASS A COMMON STOCK OF TWENTY ONE CAPITAL, INC.](https://www.cstproxy.com/cantorequitypartners/2025/proxy/images/Cantor_Equity_Partners_Inc-EGMProxy2025.pdf)
+
+21.153 &emsp; Tether was acquainted with the Chief Executive Officer [Mallers] through their previous investments and as a well-known personality in the crypto space and invited him to the Bahamas for a business meeting. [PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF CANTOR EQUITY PARTNERS, INC. AND PROSPECTUS FOR UP TO 315,116,673 SHARES OF CLASS A COMMON STOCK OF TWENTY ONE CAPITAL, INC.](https://www.cstproxy.com/cantorequitypartners/2025/proxy/images/Cantor_Equity_Partners_Inc-EGMProxy2025.pdf)
+
+21.16 &emsp; "When we founded it, and we is Tether and I, and Tether means really Giancarlo and Paolo." [-Jack Mallers, *What Bitcoin Did* 30 July 2026](https://www.youtube.com/watch?v=pVhTkdfhhhE)
+
+21.161 &emsp; "Cantor’s role was limited to the SPAC and related financing mechanics. They are not founders, not on the board, not employees, and not involved in operating the business." [-Jack Mallers](https://x.com/jackmallers/status/2020934955988365455)
+
+21.1611 &emsp; "Yes. When we were doing the de-SPAC I worked with Brandon." [-Jack Mallers](https://x.com/jackmallers/status/2020683420200763542)
+
+21.1612 &emsp; "Cantor has no operating role, no board seats, and no partnership with the business." [-Jack Mallers](https://x.com/jackmallers/status/2020682375756132478)
+
+21.1613 &emsp; "No. Cantor provided the SPAC vehicle we used to become a public company. Twenty One was co-founded by Tether and myself. Cantor did not participate in the founding or funding of the business. They have no affiliation with the company beyond the SPAC transaction (no board seats, employment, partnerships, funding, etc). To be clear: my personal experience with Cantor has not been negative necessarily, but the media has significantly misrepresented my relationship with Howard. I have never met him." [-Jack Mallers](https://x.com/jackmallers/status/2020667678906589351)
+
+21.2 &emsp; Previously, "Cumberland received 22% of all outbound volume" from Tether before 2022" according to [Protos.](https://protos.com/tether-papers-crypto-stablecoin-usdt-investigation-analysis/)
+
+21.21 &emsp; "All these Chicago guys, Cumberland, DRW, CME, CBOE, the Maller’s family, they’ve been on Bitcoin for a very long time." [-Jack Mallers, 25 April 2019, What Bitcoin Did](https://medium.com/hackernoon/jack-mallers-on-lightning-design-and-ux-e2ad140a148)
+
+21.211 &emsp; "And the other part has these wumbo relationships with CMT digital, with Akuna, with Cumberland, with exchanges and, and trying to be the centerpiece of, of bridge between deep liquidity within the Bitcoin space and the end consumer." [-Jack Mallers, The Stephan Livera Podcast](https://btctranscripts.com/stephan-livera-podcast/2019-10-29-jack-mallers)
+
+21.22 &emsp; DRW Trading is the parent company of [Cumberland Mining](https://bitcoinscoresby.com/tether/#chapter-16).
+
+21.221 &emsp; Don Wilson [is the founder](https://www.fia.org/hall-fame/articles/don-wilson) of DRW Trading.
+
+21.222 &emsp; Of FIA PTG, Joanna Mallers [said](https://www.marketswiki.com/wiki/Five_Minutes_With_Joanna_Mallers) "About two years ago, Chris Hehmeyer (CEO of HTG Capital Partners, LLC), Don Wilson (CEO of DRW Trading) and I were talking about the fact that there was so much going on in the industry, and that even though all these trading firms are competitors, we’re aligned on a lot of the topics. There didn’t seem to be an easy way for us to work together. We decided that the best way to do it would be to join some type of established organization. We launched it in January 2010, and now it’s been almost two years and we have 36 member firms, which represent a good percentage of the trading firms in Chicago. What’s interesting about it is that although we all compete for staff, trades and a lot of other things, on some other narrower topics we’re completely aligned."
+
+21.223 &emsp; Joanna Mallers is the executive director of [FIA PTG](https://www.fia.org/ptg/articles/fia-ptg-leadership).
+
+21.224 &emsp; Joanna Mallers father is [William Mallers Sr](https://www.marketswiki.com/wiki/William_J._Mallers,_Sr.), former chairman of the Chicago Board of Trade and founder of First American Discount Corporation.
+
+21.225 &emsp; William Mallers Jr [served](https://www.marketswiki.com/wiki/William_Mallers_Jr.) as the first president of First American Discount Corporation.
+
+21.2251 &emsp; William Mallers Jr [got in to](https://www.youtube.com/watch?v=WYByG5C64e8) Bitcoin in 2013 reading Michael Krieger's *Liberty Blitzkrieg* newsletter. 
+
+21.2252 &emsp; William Mallers Jr is married to [BitcoinMom](https://x.com/bitcoinmom)
+
+21.226 &emsp; Bitcoinmom [hosted](https://x.com/glcbitcoin/status/432769367554535425) some of the first Bitcoin meetups in Chicago. 
+
+21.2261 &emsp; On 23 January 2014, Andreas Antonopoulos [posts on twitter](https://x.com/aantonop/status/426483094099464195): "I will be in Chicago from 2/5 to 2/10 approx. Planning media interviews and bitcoin community meetups. Let me know if you want to meet!"
+
+21.2262 &emsp; On 9 February 2014, Antonopoulos [posts on twitter](https://x.com/aantonop/status/432630457457324032): "Tonight, I will be visiting @bitcoinmom at a small gathering in Chicago. Meeting the local bitcoin peeps!"
+
+21.2263 &emsp; Bitcoinmom [is Jack Mallers' stepmom.](https://www.youtube.com/watch?v=WYByG5C64e8)
+
+21.23 &emsp; "Um, I would say I've known the tether group for over a decade. There just weren't that many Bitcoiners around over ten years ago. So we, you know, we've done a lot of work together in El Salvador, etc." [-Jack Mallers, 23 April 2025 Bloomberg Technology interview with Caroline Hyde and Ed Ludlow](https://www.sec.gov/Archives/edgar/data/1865602/000121390025034780/ea0239364-425_cantor.htm)
+
+21.231 &emsp; "Mallers said the idea for Twenty One came out of a Telegram group chat with executives at Tether. Mallers is a long-time friend of Paolo Ardoino, the CEO of Tether, which now has its headquarters in El Salvador." [-Coindesk](https://www.coindesk.com/business/2025/07/08/jack-mallers-how-we-started-our-bitcoin-treasury-company)
+
+21.232 &emsp; According to Coindesk, Mallers [said](https://www.coindesk.com/business/2025/07/08/jack-mallers-how-we-started-our-bitcoin-treasury-company), “We've overlapped on similar projects, whether it's open source, bitcoin development, El Salvador, just ways that we can push the world in what we believe is the right direction. And so Twenty One is kind of the latest iteration of that."
+
+21.233 &emsp; [As well as](https://www.coindesk.com/business/2025/07/08/jack-mallers-how-we-started-our-bitcoin-treasury-company): "At a certain point we kind of started to challenge each other on like, should we do [a Bitcoin treasury company]?...And it came to a point of, you know, if no one is going to build it, you know, why not us?" 
+
+21.234 &emsp; "Friends should be the change they want to see in the world." [-Jack Mallers](https://www.coindesk.com/business/2025/07/08/jack-mallers-how-we-started-our-bitcoin-treasury-company)
+
+21.3 &emsp; Twenty One Capital, Inc [incorporates](https://www.sec.gov/Archives/edgar/data/2070457/000121390025121293/ea026946001ex3-1_twenty.htm) in Texas.
+
+21.31 &emsp; In the announcement video for Twenty One, Mallers [says](https://x.com/jackmallers/status/1915399337913290867) "We intend to leverage capital markets to maximize #Bitcoin ownership per share (BPS) & pioneer #Bitcoin-native financial tools"
+
+21.4 &emsp; On 13 March 2025, Tether proposed that only Tether, Bitfinex and SoftBank have voting rights with respect to their Pubco Stock. [PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF CANTOR EQUITY PARTNERS, INC. AND PROSPECTUS FOR UP TO 315,116,673 SHARES OF CLASS A COMMON STOCK OF TWENTY ONE CAPITAL, INC.](https://www.cstproxy.com/cantorequitypartners/2025/proxy/images/Cantor_Equity_Partners_Inc-EGMProxy2025.pdf)
+
+21.41 &emsp; On the Ides of March 2025, Tether, Bitfinex, Cantor, and SoftBank agree that Twenty One will have two types of shares. Investors get Class A shares, which share in the company's profits equally but give no say in decisions, except where the law requires it. Tether, Bitfinex and SoftBank also receive one Class B share for every Class A share they own. Class B shares carry full voting power but no share of profits. [PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF CANTOR EQUITY PARTNERS, INC. AND PROSPECTUS FOR UP TO 315,116,673 SHARES OF CLASS A COMMON STOCK OF TWENTY ONE CAPITAL, INC.](https://www.cstproxy.com/cantorequitypartners/2025/proxy/images/Cantor_Equity_Partners_Inc-EGMProxy2025.pdf)
+
+21.42 &emsp; On April 22, 2025, CEP, Twenty One Capital, Inc., a Texas corporation (“Pubco”), Twenty One Merger Sub D, a Cayman Islands exempted company and wholly owned subsidiary of Pubco (“CEP Merger Sub”), Twenty One Assets, LLC, a Delaware limited liability company (the “Company” or “Twenty One”), Tether Investments, S.A. de C.V., an El Salvador sociedad anónima de capital variable (“Tether”), iFinex, Inc., a British Virgin Islands company (“Bitfinex” and, together with Tether, the “Sellers”) and, solely for certain limited purposes, Stellar Beacon LLC, a Delaware limited liability company (“SoftBank”), entered into a business combination agreement (as amended, restated or otherwise modified from time to time, the “Business Combination Agreement”). [PROXY STATEMENT FOR EXTRAORDINARY GENERAL MEETING OF SHAREHOLDERS OF CANTOR EQUITY PARTNERS, INC. AND PROSPECTUS FOR UP TO 315,116,673 SHARES OF CLASS A COMMON STOCK OF TWENTY ONE CAPITAL, INC.](https://www.cstproxy.com/cantorequitypartners/2025/proxy/images/Cantor_Equity_Partners_Inc-EGMProxy2025.pdf)
+
+21.5 &emsp; On 9 December 2025, Twenty One Capital [begins trading](https://www.sec.gov/Archives/edgar/data/2070457/000121390025119445/ea026879401ex99-1_twenty.htm) on NYSE under the ticker XXI with over 43,000 Bitcoin in holdings.
+
+21.51 &emsp; On 12 March 2026, Twenty One Capital holds its first shareholder meeting.
+
+21.52 &emsp; "The following proposal was submitted to the shareholders at the Annual Meeting: To elect Jack Mallers, Paolo Ardoino, Zachary Lyons, Bo Hines, Raphael Zagury, Jared Roscoe and Vikas J. Parekh to serve until the next annual meeting of shareholders and until his or her successor is elected and qualified, or until his earlier death, resignation, or removal." [US SEC Form 8-K Current Report](https://www.sec.gov/Archives/edgar/data/2070457/000121390026028372/ea0281363-8k_twenty.htm)
+
+21.521 &emsp; "Each of Paolo Ardoino, Zachary Lyons, Bo Hines and Raphael Zagury (together, the 'Tether Affiliate Group Directors') and Jared Roscoe and Vikas J. Parekh (together, the 'SoftBank Directors') executed and delivered a letter of resignation from the Company’s board of directors and all applicable committees thereof, which resignation shall become effective immediately upon request by Tether" [-Twenty One Capital Form 8-K 12 March 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026028372/ea0281363-8k_twenty.htm)
+
+21.6 &emsp; "The last big announcement is the new credit facility that we have with Tether. Um, I called the Tether guys. I said, hey, listen, the biggest inhibitor to the growth of credit in the Bitcoin space, giving Bitcoiners a slew of financial products, not just a 12 month Bitcoin backed loan, but what about a line of credit? What about a Bitcoin backed credit card? There’s so much we at Strike can do and the ambitions that we have. But the problem is who’s going to finance it? Where’s the money going to come from? Unfortunately, Bitcoin backed loans don’t have implicit government guarantees yet. It’s been very difficult for the space to be able to find financing and Tether said. We got your back. Any amount of capital, you let us know and we’re here for Bitcoiners with you guys. And so we are going to start out with a $2.1 billion facility to make sure that we can meet any amount of demand, any order side." [-Jack Mallers, keynote speech at Bitcoin 2026 Las Vegas](https://www.sec.gov/Archives/edgar/data/2070457/000121390026049675/ea028819601ex99-3.htm)
+
+21.61 &emsp; "I had started confusing momentum for competence. Attention for proof of work. Vision for execution. I had become more interested in announcing than shipping." [-Jack Mallers, "The Last Honest Market" 23 July 2026](https://x.com/jackmallers/status/2080407911222612091)
+
+21.7 &emsp; On 29 April 2026, Tether [proposes](https://tether.io/news/tether-investments-proposes-merger-plans-at-twenty-one-capital-to-accelerate-its-strategic-direction/) a merger between Twenty One Capital, Strike, and Elektron Energy.
+
+21.71 &emsp; "I own and control Strike. Strike has nothing to do with Tether." [-Jack Mallers](https://x.com/jackmallers/status/2066896536940806158)
+
+21.72 &emsp; "Tether Investments intends to vote its shares in favor of a proposed merger between XXI and Strike, a leading Bitcoin financial services company, and a proposed merger of the combined entities with Elektron Energy, a large-scale Bitcoin mining platform." [-Tether press release](https://tether.io/news/tether-investments-proposes-merger-plans-at-twenty-one-capital-to-accelerate-its-strategic-direction/)
+
+21.721 &emsp; "I own and control Strike. Strike is mine." [-Jack Mallers](https://x.com/jackmallers/status/2066905499744846067)
+
+21.73 &emsp; "Tether Investments also intends to recommend that Raphael Zagury, Founder and CEO of Elektron, serve as President." [-Tether press release 29 April 2026](https://tether.io/news/tether-investments-proposes-merger-plans-at-twenty-one-capital-to-accelerate-its-strategic-direction/)
+
+21.8 &emsp; "On May 19, 2026, in connection with the consummation of the Transaction (as defined below), that certain Governance Agreement, dated December 8, 2025 (the “Governance Agreement”), by and among Twenty One Capital, Inc. (the “Company”), Tether Investments, S.A. de C.V., an El Salvador sociedad anónima de capital variable (“Tether Investments”), Stellar Beacon LLC, a Delaware limited liability company (“SoftBank”) and iFinex, Inc., a British Virgin Islands company (“Bitfinex”), was terminated in accordance with the terms of the Governance Agreement." [-Twenty One Capital Form 8-K 20 May 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026059270/ea0291071-8k_twenty.htm)
+
+21.81 &emsp; "So fiat. So painful. So not me. So bear market." [-Jack Mallers, "The Last Honest Market" 23 July 2026](https://x.com/jackmallers/status/2080407911222612091)
+
+21.811 &emsp; Tether acquires SoftBank's stake in Twenty One Capital. [-James Hunt, "Tether acquires SoftBank's stake in Twenty One Capital as share price jumps 5%" *The Block* 20 May 2026](https://www.theblock.co/news/business/2026-05-20-tether-acquires-softbanks-stake-in-twenty-one-capital-as-share-price-jumps-5-402015) 
+
+21.82 &emsp; "SoftBank’s involvement gave XXI the kind of institutional depth that few early-stage companies ever have. Their experience backing some of the most consequential technology companies in the world brought credibility, perspective, and discipline to XXI during a critical period of formation." [-Paolo Ardoino, Tether press release "Tether International Deepens Commitment to Twenty One Capital Through Acquisition of SoftBank’s Stake"](https://tether.io/news/tether-international-deepens-commitment-to-twenty-one-capital-through-acquisition-of-softbanks-stake/)
+
+21.821 &emsp; "At the close of the transaction, SoftBank's representatives on XXI's board of directors resigned in accordance with the shareholders' agreement." [-Marcello Bussi, "Tether compra l’intera partecipazione di Softbank in Twenty One Capital" 22 May 2026](https://www.milanofinanza.it/news/tether-compra-l-intera-partecipazione-di-softbank-in-twenty-one-capital-202605221218283050)
+
+21.83 &emsp; "SoftBank was on the board. SoftBank stepped down from the board. The board changed and so things changed." [-Jack Mallers, *What Bitcoin Did* 30 July 2026](https://www.youtube.com/watch?v=pVhTkdfhhhE)
+
+21.831 &emsp; "I won't go too much into the whole SoftBank chapter but obviously there was disagreement there too at some point." [-Jack Mallers, *What Bitcoin Did* 30 July 2026](https://www.youtube.com/watch?v=pVhTkdfhhhE)
+
+21.84 &emsp; "AUSTIN, Texas - June 8, 2026 – Twenty One Capital, Inc. (“Twenty One” or “XXI”) today announced the appointment of Paul S. Lalljie as an independent director to its Board of Directors. Lalljie will also serve as a member of the Board’s audit committee." [-Twenty One Capital press release 8 June 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026066003/ea029381701ex99-1.htm)
+
+21.85 &emsp; "On June 30, 2026, the Board of Directors (the “Board”) of Twenty One Capital, Inc. (the “Company”) appointed Karl Olsoni to the Board, effective June 30, 2026. His term will expire at the 2027 annual general meeting of the shareholders of the Company at which members of the Board are elected or until his earlier death, resignation, disqualification, or removal. In addition, the Board appointed Mr. Olsoni to the Audit Committee of the Board, effective June 30, 2026."
+
+21.86 &emsp; "How do you make the whole capital stack happy? Because if you have a Bitcoin position that's underwater and an equity that's trading under net asset value then you can sell Bitcoin which makes the common shareholders happy, the preferred holders happy and the debt holders happy but it's bad for Bitcoin and bitcoin holders. You can sell common equity which makes the Bitcoiners happy, which makes the preferred holders happy and the debt holders happy but it's bad for the common shareholder." [-Jack Mallers](https://x.com/TheBlockCo/status/2066589209691926791)
+
+21.861 &emsp; On 1 July 2026, Mallers [tweets](https://x.com/jackmallers/status/2072492212919976239): "XXI is focusing on evaluating and executing on @tether’s proposal for the strategic direction of the company." 
+
+21.87 &emsp; "Effective July 15, 2026, Mr. Zagury resigned from the Audit Committee, the Nominating and Corporate Governance Committee and the Compensation Committee of the Company." [-Twenty One Capital Form 8-K 15 July 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026079805/ea0298629-8k_twenty.htm)
+
+21.871 &emsp; "Effective July 15 2026, the Board appointed (i) Zachary Lyons to the Nominating and Corporate Governance Committee and the Compensation Committee, (ii) Paul Lalljie to the Nominating and Corporate Governance Committee and as Chair of the Audit Committee, and (iii) Karl Olsoni to the Compensation Committee, in each case effective immediately." [-Twenty One Capital Form 8-K 15 July 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026079805/ea0298629-8k_twenty.htm)
+
+21.88 &emsp; "People will get caught up in drama and rumors. That is all noise. Very few people have done more from bitcoin than Paolo, Jack, Strike, and Tether. I trust that they are making the right decisions for bitcoin, for themselves, and for their businesses." [-Anthony Pompliano](https://x.com/APompliano/status/2079558578013163555)
+
+21.9 &emsp; "Dear Investors, I have decided to step down as CEO of Twenty One." [-Jack Mallers, "Letter to Strike investors" 22 July 2026](https://x.com/jackmallers/status/2079975046832062811)
+
+21.91 &emsp; "This wasn't an easy decision, but it was the right one. This experience brought tremendous clarity about who I am and what I want to build. My life's work remains Bitcoin. My Bitcoin company is @Strike" [-Jack Mallers](https://x.com/jackmallers/status/2079543739815497742)
+
+21.911 &emsp; "Twenty One's board and I ultimately wanted different futures for the company. When that became clear, stepping aside was the right decision. It was not my decision to make." [-Jack Mallers](https://x.com/jackmallers/status/2080132559636136095)
+
+21.912 &emsp; "I resigned voluntarily, and I’m not going anywhere." [-Jack Mallers](https://x.com/jackmallers/status/2079575053570637870)
+
+21.913 &emsp; "Take your front lawn, for example. A lawn does not naturally grow into a perfect green carpet. It grows unevenly. Weeds appear. Seeds travel. Weather changes it. Animals disturb it. Left alone, it becomes wild. Is mowing your lawn bad?" [-Jack Mallers](https://x.com/jackmallers/status/2079575053570637870) 
+
+21.9131 &emsp; "Money is not your front lawn." [-Jack Mallers](https://x.com/jackmallers/status/2079575053570637870)
+
+21.92 &emsp; "Tether ❤️ XXI Tether ❤️ Strike" [-Paolo Ardoino](https://x.com/paoloardoino/status/2079568017667539127)
+
+21.921 &emsp; "With the founding chapter complete, XXI’s Board and Mallers have agreed that this is the right moment to transition leadership." [-Tether press release, "Raphael Zagury Appointed as New CEO of Twenty One Capital / Jack Mallers to Step Down" 21 July 2026](https://tether.io/news/raphael-zagury-appointed-as-new-ceo-of-twenty-one-capital-jack-mallers-to-step-down/)
+
+21.93 &emsp; "I had no governing control to do what I wanted to do. It was ultimately up to the board." [-Jack Mallers, *What Bitcoin Did* 30 July 2026](https://www.youtube.com/watch?v=pVhTkdfhhhE)
+
+21.931 &emsp; "Looking back, there is a lot I would do differently. As a leader, I want you to know that." [-Jack Mallers, "Letter to Strike investors" 22 July 2026](https://x.com/jackmallers/status/2079975046832062811)
+
+21.932 &emsp; "This is not where I explain every detail. But pretending the resignation is separate from the bear market I am describing would be dishonest. It is part of the weather. It is one of the ways reality is asking whether I am actually who I say I am." [-Jack Mallers, "The Last Honest Market" 23 July 2026](https://x.com/jackmallers/status/2080407911222612091)
+
+21.933 &emsp; "The Executive shall retain 1,522,407 vested stock options to purchase Common Stock, each with an exercise price of $14.43 per share, which the Executive may exercise for the ninety (90)-day period following the Separation Date in accordance with the terms of the applicable award agreement(s); provided that no acceleration shall apply to any other stock options, all of which shall be forfeited without compensation as of the Separation Date." [-Separation agreement and release between Twenty One Capital and Jack Mallers, dated July 20, 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026079805/ea029862901ex10-1.htm)
+
+21.9331 &emsp; "A cash payment in the amount of $1,151,046.48, which represents (A) $5.23 multiplied by the sum of (x) 201,706 shares of Common Stock previously delivered to the Executive on April 10, 2026 in settlement of vested time-based restricted stock units (the “Repurchased RSU Shares”) and (y) 25,154 shares of Common Stock previously delivered to the Executive on April 10, 2026 in connection with the payment of the Executive’s 2025 annual bonus." [-Separation agreement and release between Twenty One Capital and Jack Mallers, dated July 20, 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026079805/ea029862901ex10-1.htm)
+
+21.934 &emsp; "No, we do not want a managed, smoothed-over wedding. We should not mow the lawn. We should let it grow and allow the wedding to express its natural truth." [-Jack Mallers, "The Last Honest Market" 23 July 2026](https://x.com/jackmallers/status/2080407911222612091)
+
+21.94 &emsp; On 23 July 2026, Mallers [publishes](https://x.com/jackmallers/status/2080407911222612091) "The Last Honest Market." 
+
+21.941 &emsp; Mallers also [recorded](https://pod.wave.co/podcast/the-jack-mallers-show/the-last-honest-market) an audio version of this "fairly vulnerable piece." 
+
+21.942 &emsp; "I wrote the first version of this essay on the morning of Saturday, July 11, before I resigned from Twenty One. At the time, my plan was simple: publish it first thing that Monday morning. On Sunday night, July 12, my team told me I could not release it until after we publicly disclosed I was stepping down." [-Jack Mallers, "The Last Honest Market" 23 July 2026](https://x.com/jackmallers/status/2080407911222612091)
+
+21.95 &emsp; "AUSTIN, Texas – July 21, 2026 – Twenty One Capital, Inc. (“Twenty One” or “XXI”) (NYSE: XXI) today announced that its Board of Directors has appointed Raphael Zagury as Chief Executive Officer, effective July 20. Mr. Zagury succeeds Jack Mallers, who is stepping down to focus on Strike during its next phase of growth. He and Mr. Mallers are working together to ensure an orderly transition." [-Twenty One Capital press release "Twenty One Capital Appoints Raphael Zagury as Chief Executive Officer" 21 July 2026](https://www.sec.gov/Archives/edgar/data/2070457/000121390026079805/ea029862901ex99-1.htm)
